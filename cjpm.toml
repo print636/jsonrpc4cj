@@ -1,0 +1,22 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "jsonrpc"
+  description = "JSON-RPC 2.0 implementation for Cangjie language"
+  version = "1.0.0"
+  target-dir = ""
+  src-dir = ""
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+
+[dependencies]
+
+[target.x86_64-w64-mingw32]
+  [target.x86_64-w64-mingw32.bin-dependencies]
+    path-option = ["${CANGJIE_STDX_PATH}"]
+
+[target.aarch64-apple-darwin]
+  [target.aarch64-apple-darwin.bin-dependencies]
+    path-option = ["third_party/stdx/darwin_aarch64_llvm/static/stdx"]
